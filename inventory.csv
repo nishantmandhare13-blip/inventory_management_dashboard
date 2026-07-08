@@ -1,0 +1,7 @@
+Product,Category,Supplier,Stock,Reorder_Level,Unit_Price
+Laptop,Electronics,Dell,50,20,800
+Mouse,Electronics,Logitech,15,20,20
+Chair,Furniture,IKEA,80,30,70
+Desk,Furniture,IKEA,10,15,150
+Notebook,Stationery,Staples,200,50,3
+Pen,Stationery,Staples,500,100,1
